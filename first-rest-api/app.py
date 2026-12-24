@@ -33,14 +33,14 @@ def create_item(name):
             return new_item,201
     return{"message":"store not found"},404
 
-@app.post("/stores/<string:name>")
+@app.get("/stores/<string:name>")
 def get_store(name):
     for store in stores:
         if store["name"]==name:
             return store
     return{"message":"store not found"},404
 
-@app.post("/stores/<string:name>/item")
+@app.get("/stores/<string:name>/item")
 def get_item(name):
     for store in stores:
         if store["name"]==name:
