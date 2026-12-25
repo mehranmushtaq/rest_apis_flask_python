@@ -12,7 +12,7 @@ stores =[
         ]
     }
 ]
-@app.get("/stores") #end point http://127.0.0.1:5000/stores
+@app.get("/stores") 
 def get_stores():
     return{"stores":stores}
 
